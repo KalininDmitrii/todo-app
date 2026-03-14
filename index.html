@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div>
+        <h1>Список задач</h1>
+      </div>
+    </header>
+
+    <section id="filters" class="toolbar"></section>
+
+    <section id="feedback" class="feedback" aria-live="polite"></section>
+
+    <main id="taskList" class="grid" aria-live="polite"></main>
+  </div>
+
+  <div id="modal" class="modal hidden" aria-hidden="true"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
